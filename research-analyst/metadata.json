@@ -1,0 +1,6 @@
+{
+  "name": "Research Analyst Platform",
+  "description": "A dual-tab terminal for professional equity research analysts to instantly extract dense structured insights from corporate earnings transcripts/PDFs and perform comprehensive company overviews powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
